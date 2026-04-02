@@ -221,15 +221,6 @@ dc02 successfully promoted as an additional domain controller and Global Catalog
 
 ---
 
-## Issues Encountered — Summary
-
-| Attempt | Error Code          | Root Cause                                      | Fix                                              |
-|---------|---------------------|-------------------------------------------------|--------------------------------------------------|
-| 1       | DCPromo.General.25  | Wrong account name, ambiguous credential format | Use UPN format, correct account `grok-dmn-adm`  |
-| 2       | DCPromo.General.26  | Placeholder password in ConvertTo-SecureString  | Supply actual credential password                |
-| 3       | DCPromo.General.54  | dc02 cloned from dc01, duplicate machine SID    | Run sysprep /generalize on dc02 before promoting |
-
----
 
 ## Notes
 
