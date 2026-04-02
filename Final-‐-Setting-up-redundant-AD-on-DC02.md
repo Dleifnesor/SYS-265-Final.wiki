@@ -1,10 +1,4 @@
 
-## Objective
-
-Add a redundant Active Directory Domain Services domain controller (dc02) to the existing grok.local domain hosted on dc01. Both machines are Windows Server Core. Management is performed from mgmt01, a Windows Server with GUI.
-
----
-
 ## Environment
 
 | Host  | IP           | Role                        | OS                  |
