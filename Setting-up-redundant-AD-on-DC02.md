@@ -18,7 +18,7 @@ Rename-Computer -NewName "dc02" -Restart
 ### 3. Static IP and DNS
 
 ```powershell
-New-NetIPAddress -InterfaceAlias "Ethernet" -IPAddress 172.16.1.13 -PrefixLength 24 -DefaultGateway 172.16.1.1
+New-NetIPAddress -InterfaceAlias "Ethernet" -IPAddress 172.16.1.13 -PrefixLength 24 -DefaultGateway 172.16.1.2
 Set-DnsClientServerAddress -InterfaceAlias "Ethernet" -ServerAddresses 172.16.1.12
 ```
 
