@@ -5,7 +5,7 @@
 
 ### Initial environment setup/configuration: 
 
-Accounts, system hostnames, IP addresses, domain creation, network connectivity, DNS, and DHCP.
+Accounts, system hostnames, IP addresses, domain creation, firewall configuration, network connectivity, DNS, and DHCP.
 
 ---
 ## Firewall (fw01)
