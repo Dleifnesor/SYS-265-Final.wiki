@@ -7,8 +7,6 @@
 
 Accounts, system hostnames, IP addresses, domain creation, network connectivity, DNS, and DHCP.
 
-Services were not required to be installed to meet the milestone, however docker + ansible on their relevant systems were installed.
-
 ---
 ## Firewall (fw01)
 ### Final config:
