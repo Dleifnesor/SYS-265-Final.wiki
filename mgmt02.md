@@ -39,5 +39,5 @@ sudo nano /etc/systemd/resolved.conf then add DNS and domain under [resolve]:
 `sudo systemctl reboot`
 
 ---
-## Ansible
+## Ansible Config
 ex
