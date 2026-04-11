@@ -38,7 +38,20 @@ sudo nano /etc/systemd/resolved.conf then add DNS and domain under [resolve]:
 
 `sudo systemctl reboot`
 
-### DHCP Config
+### Ansible
+- Create the file /etc/sudoers.d/sys265
+  - `sudo nano /etc/sudoers.d/sys265`
+- Add the following line to that file:
+
+<img width="626" height="71" alt="Screen Shot 2026-02-21 at 10 33 13 PM" src="https://github.com/user-attachments/assets/c64e7d3d-f9f8-4144-b060-7ff5bf5226e9" />
+
+~~~
+sudo chmod 440 /etc/sudoers.d/sys265
+sudo visudo -c
+~~~
+
+---
+## DHCP Config
 ~~~
 sudo apt update
 sudo apt install kea
@@ -123,16 +136,4 @@ Configure Windows clients
 ~~~
 ipconfig /release
 ipconfig /renew
-~~~
-
-### Ansible
-- Create the file /etc/sudoers.d/sys265
-  - `sudo nano /etc/sudoers.d/sys265`
-- Add the following line to that file:
-
-<img width="626" height="71" alt="Screen Shot 2026-02-21 at 10 33 13 PM" src="https://github.com/user-attachments/assets/c64e7d3d-f9f8-4144-b060-7ff5bf5226e9" />
-
-~~~
-sudo chmod 440 /etc/sudoers.d/sys265
-sudo visudo -c
 ~~~
