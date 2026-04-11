@@ -5,7 +5,7 @@
 - IP address: 172.16.1.11
 - Network connectivity: Yes
 - DNS resolving: Yes
-- Local Admin: grok-adm
+- Local Admin: deployer
 
 ---
 ## Setup:
