@@ -18,7 +18,7 @@ Open powershell and run sconfig, then set up the following configuration:
 - After installing features, add dc01 to the list of managed servers. Right click on All Servers > Add Servers > type "dc" and click "find now" > double click dc01 > Now dc02 is in All Servers.
 
 #
-### Configure DNS
+### DNS
 - Go to DNS > right click ad01 > DNS manager > new reverse lookup zone.
 - Keep defaults, fill in 172.16.1 for network ID.
 - Forward lookup zones > add host > create new A records and associated PTR records for all hosts:
