@@ -52,5 +52,5 @@ sudo visudo -c
 ~~~
 
 ---
-## Redundancy
+## Redundant DHCP config
 ex
