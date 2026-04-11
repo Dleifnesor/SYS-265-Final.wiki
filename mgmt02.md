@@ -8,7 +8,7 @@
 - Local Admin: grok-adm
 
 ### Setup:
-- Set up local admin account: grok-adm, add to sudo group.
+- Set up local admin account: deployer, add to sudo group.
 
 `sudo nano /etc/netplan/50-cloud-init.yaml`
 
