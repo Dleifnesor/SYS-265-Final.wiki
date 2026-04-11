@@ -1,4 +1,4 @@
-### Redundant DHCP Server (dhcp02)
+## Redundant DHCP Server (dhcp02)
 ### Final Config:
 - OS: Ubuntu Server 24.04.02 Noble
 - Hostname: dhcp02
