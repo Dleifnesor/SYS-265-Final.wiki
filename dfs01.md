@@ -1,12 +1,12 @@
 ## File server 1 (dfs01)
-### Final Config:
+### Final Config
 - OS: Windows Server 2022 Core
 - Hostname: dfs01
 - IP address: 172.16.1.90
 - Network connectivity: Yes
 - DNS resolving: Yes
 
-### Setup:
+### Setup
 Open powershell and run sconfig, then set up the following configuration:
 - Select option 2 for computer name, change computer name to dfs01, restart.
 - After restart, open sconfig again and select option 5 for update setting > manual.
