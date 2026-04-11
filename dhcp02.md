@@ -50,5 +50,6 @@ sudo chmod 440 /etc/sudoers.d/sys265
 sudo visudo -c
 ~~~
 
-### Redundant DHCP config
+---
+## Redundant DHCP config
 ex
