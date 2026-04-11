@@ -7,8 +7,7 @@
 - DNS resolving: Yes
 - Local Admin: deployer
 
----
-## Setup:
+### Setup:
 - Set up local admin account: deployer, add to sudo group.
 
 `sudo nano /etc/netplan/50-cloud-init.yaml`
@@ -51,6 +50,5 @@ sudo chmod 440 /etc/sudoers.d/sys265
 sudo visudo -c
 ~~~
 
----
-## Redundant DHCP config
+### Redundant DHCP config
 ex
