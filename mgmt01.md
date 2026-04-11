@@ -1,12 +1,12 @@
 ## AD Management Server (mgmt01)
-### Final Config:
+### Final Config
 - OS: Windows Server 2022 GUI
 - Hostname: mgmt01
 - IP address: 172.16.1.14
 - Network connectivity: Yes
 - DNS resolving: Yes
 
-### Setup:
+### Setup
 Open powershell and run sconfig, then set up the following configuration:
 - Select option 2 for computer name, change computer name to mgmt01, restart.
 - After restart, open sconfig again and select option 5 for update setting > manual.
