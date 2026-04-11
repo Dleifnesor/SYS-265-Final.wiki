@@ -23,3 +23,14 @@ Open powershell and run sconfig, then set up the following configuration:
 - Keep defaults, fill in 172.16.1 for network ID.
 - Forward lookup zones > add host > create new A records and associated PTR records for all hosts:
 <img width="544" height="379" alt="Screen Shot 2026-04-03 at 1 32 10 AM" src="https://github.com/user-attachments/assets/3b9fb5bc-8e53-4aa6-8546-cef66c9b684c" />
+
+#
+### Ansible
+Run in admin powershell:
+~~~
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+~~~
