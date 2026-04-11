@@ -5,7 +5,7 @@
 - IP address: 172.16.1.10
 - Network connectivity: Yes
 - DNS resolving: Yes
-- Local Admin: grok-adm
+- Local Admin: deployer
 
 ### Setup:
 - Set up local admin account: deployer, add to sudo group.
