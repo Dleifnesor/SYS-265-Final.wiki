@@ -7,7 +7,8 @@
 - DNS resolving: Yes
 - Local Admin: grok-adm
 
-### Setup:
+---
+## Setup:
 - Set up local admin account: grok-adm, add to sudo group.
 
 `sudo nano /etc/netplan/50-cloud-init.yaml`
@@ -39,7 +40,7 @@ sudo nano /etc/systemd/resolved.conf then add DNS and domain under [resolve]:
 `sudo systemctl reboot`
 
 ---
-### Redundancy
+## Redundancy
 ex
 
 ---
