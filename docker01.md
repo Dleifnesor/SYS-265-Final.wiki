@@ -1,5 +1,5 @@
 ## CMS Server (docker01)
-### Final Config:
+### Final Config
 - OS: Ubuntu Server 24.04.02 Noble
 - Hostname: docker01
 - IP address: 172.16.1.5
@@ -7,7 +7,7 @@
 - DNS resolving: Yes
 - Local admin: deployer
 
-### Setup:
+### Setup
 - Set up local admin account: deployer, add to sudo group.
 
 `sudo nano /etc/netplan/50-cloud-init.yaml`
