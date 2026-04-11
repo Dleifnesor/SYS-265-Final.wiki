@@ -1,5 +1,5 @@
 ## DHCP Management Server / Ansible Controller (mgmt02)
-### Final Config:
+### Final Config
 - OS: Ubuntu Server 24.04.02 Noble
 - Hostname: mgmt02
 - IP address: 172.16.1.16
@@ -7,7 +7,7 @@
 - DNS resolving: Yes
 - Local Admin: deployer
 
-### Setup:
+### Setup
 - Set up local admin account: deployer, add to sudo group.
 
 `sudo nano /etc/netplan/50-cloud-init.yaml`
