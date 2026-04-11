@@ -14,3 +14,13 @@ Open powershell and run sconfig, then set up the following configuration:
 - Select option 8 again > network adapter > preferred DNS server > 172.16.1.12
 - Restart server, After restart, open sconfig.
 - Select 1 for change domain > join grok.local domain > specify authorized user as grok\administrator
+
+### Ansible
+Run in admin powershell:
+~~~
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+~~~
