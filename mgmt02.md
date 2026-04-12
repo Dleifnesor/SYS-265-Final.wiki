@@ -40,3 +40,23 @@ sudo nano /etc/systemd/resolved.conf then add DNS and domain under [resolve]:
 
 ---
 ## Ansible Config
+
+~~~
+sudo -i
+apt install ansible sshpass python3-paramiko
+ssh-keygen
+~~~
+- Copy ID to all linux boxes:
+~~~
+ssh-copy-id -i /home/deployer/.ssh/id_XXXXXXX.pub deployer@HOSTNAME
+~~~
+~~~
+eval $(ssh-agent)
+ssh-add -t 288000
+mkdir -p ansible/roles
+cd ansible
+sudo vi inventory.txt
+~~~
+<img width="284" height="317" alt="Screen Shot 2026-04-11 at 7 02 23 PM" src="https://github.com/user-attachments/assets/ffe4f36e-5b5a-4ed1-966c-e66b2ecb528b" />
+
+ansible windows -i inventory.txt -m ansible.windows.win_ping -k
