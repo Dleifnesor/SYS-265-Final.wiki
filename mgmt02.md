@@ -58,5 +58,6 @@ cd ansible
 sudo vi inventory.txt
 ~~~
 <img width="284" height="317" alt="Screen Shot 2026-04-11 at 7 02 23 PM" src="https://github.com/user-attachments/assets/ffe4f36e-5b5a-4ed1-966c-e66b2ecb528b" />
-
-ansible windows -i inventory.txt -m ansible.windows.win_ping -k
+~~~
+ansible <WINDOWS MACHINES> -i inventory.txt -m ansible.windows.win_ping -k
+ansible <LINUX MACHINES> -i inventory.txt -m ping
