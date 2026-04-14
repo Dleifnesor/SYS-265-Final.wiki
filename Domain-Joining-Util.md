@@ -135,16 +135,18 @@ session optional pam_mkhomedir.so skel=/etc/skel umask=077
 ```bash
 # Confirm domain membership
 realm list
-<img width="403" height="240" alt="image" src="https://github.com/user-attachments/assets/49618769-a97c-46da-ba10-d379cfc048b8" />
 
 # Test AD user lookup
 id Administrator@grok.local
-<img width="1126" height="77" alt="image" src="https://github.com/user-attachments/assets/47313191-6eb0-44fc-9a8d-8a846cedcb0c" />
 
 # Test Kerberos authentication
 kinit Administrator@GROK.LOCAL
 klist
 ```
+<img width="403" height="240" alt="image" src="https://github.com/user-attachments/assets/49618769-a97c-46da-ba10-d379cfc048b8" />
+
+<img width="1126" height="77" alt="image" src="https://github.com/user-attachments/assets/47313191-6eb0-44fc-9a8d-8a846cedcb0c" />
+
 <img width="587" height="85" alt="image" src="https://github.com/user-attachments/assets/a5d136e1-075c-46cf-9529-9eb61f4495ef" />
 
 ---
