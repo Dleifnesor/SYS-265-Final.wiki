@@ -12,7 +12,7 @@
 
 `sudo nano /etc/netplan/50-cloud-init.yaml`
 
-<img width="592" height="235" alt="Screen Shot 2026-04-03 at 1 06 36 AM" src="https://github.com/user-attachments/assets/85f89ea3-91cb-4e80-b39d-732dc26320c9" />
+
 
 `sudo netplan apply`
 
@@ -57,7 +57,7 @@ mkdir -p ansible/roles
 cd ansible
 sudo vi inventory.txt
 ~~~
-<img width="284" height="317" alt="Screen Shot 2026-04-11 at 7 02 23 PM" src="https://github.com/user-attachments/assets/ffe4f36e-5b5a-4ed1-966c-e66b2ecb528b" />
+<img width="390" height="558" alt="Screen Shot 2026-04-15 at 7 12 28 PM" src="https://github.com/user-attachments/assets/26f70612-0bef-4fe5-b999-9253f7432d33" />
 
 ~~~
 ansible <WINDOWS MACHINES> -i inventory.txt -m ansible.windows.win_ping -k
