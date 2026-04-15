@@ -59,6 +59,8 @@ sudo vi inventory.txt
 ~~~
 <img width="390" height="558" alt="Screen Shot 2026-04-15 at 7 12 28 PM" src="https://github.com/user-attachments/assets/26f70612-0bef-4fe5-b999-9253f7432d33" />
 
+- Then SSH into all boxes
+
 ~~~
 ansible <WINDOWS MACHINES> -i inventory.txt -m ansible.windows.win_ping -k
 ansible <LINUX MACHINES> -i inventory.txt -m ping
