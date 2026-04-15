@@ -1,6 +1,6 @@
 Welcome to the SYS-265-Final wiki!
 
-## RVTM
+## Inventory
 
 | System | IP Address | OS | Role | Wiki Page |
 |---|---|---|---|---|
