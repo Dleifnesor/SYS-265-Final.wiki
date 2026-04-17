@@ -17,4 +17,5 @@ Welcome to the SYS-265-Final wiki!
 | dfs02 | 172.16.1.91 | Windows Server Core 2022 | DFS Namespace / Profiles Share (Redundant) | [dfs02](https://github.com/Dleifnesor/SYS-265-Final/wiki/dfs02) |
 | w01 | 172.16.1.104 | Windows 10 | Domain Workstation | [w01](https://github.com/Dleifnesor/SYS-265-Final/wiki/w01) |
 | w02 | 172.16.1.101 | Windows 10 | Domain Workstation | [w02](https://github.com/Dleifnesor/SYS-265-Final/wiki/w02) |
+<img width="1197" height="652" alt="image" src="https://github.com/user-attachments/assets/b1fc2175-8f48-45f9-8eae-1f3bbe79367e" />
 
