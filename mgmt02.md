@@ -7,7 +7,6 @@
 - DNS resolving: Yes
 - Local Admin: deployer
 
----
 ### Setup
 - Set up local admin account: deployer, add to sudo group.
 
@@ -39,7 +38,6 @@ sudo nano /etc/systemd/resolved.conf then add DNS and domain under [resolve]:
 
 `sudo systemctl reboot`
 
----
 ### Ansible
 
 ~~~
