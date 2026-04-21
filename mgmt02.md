@@ -64,3 +64,6 @@ sudo vi inventory.txt
 ansible <WINDOWS MACHINES> -i inventory.txt -m ansible.windows.win_ping -k
 ansible <LINUX MACHINES> -i inventory.txt -m ping
 ~~~
+
+---
+### Milestone 3 Ansible Requirements
