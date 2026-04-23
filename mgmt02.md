@@ -103,10 +103,12 @@ ansible ubuntu -i inventory.txt -a "sudo passwd -S grok"
 ### Adding Windows Domain User
 
 ~~~
-ansible dc01 -i inventory.txt -m shell -a "New-ADUser -Name 'grok' -SamAccountName 'grok' -AccountPassword (ConvertTo-SecureString 'grokgrok11*' -AsPlainText -Force) -Enabled $true" -k
+ansible dc01 -i inventory.txt -m ansible.windows.win_shell -a 'New-ADUser -Name "grok" -SamAccountName "grok" -AccountPassword (ConvertTo-SecureString '<REDACTED>' -AsPlainText -Force) -Enabled $true' -k
 
-ansible dc01 -i inventory.txt -m shell -a "Get-ADUser grok"
+ansible dc01 -i inventory.txt -m ansible.windows.win_shell -a 'Get-ADUser grok' -k
 ~~~
+
+<img width="1033" height="276" alt="Screen Shot 2026-04-24 at 12 28 33 AM" src="https://github.com/user-attachments/assets/06c4dcc9-bd13-408c-b8a7-2cd66628288b" />
 
 ### Deploying Application Via Ansible Playbook
 
