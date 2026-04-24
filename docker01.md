@@ -1,4 +1,4 @@
-## CMS Server (docker01)
+## Wikimedia Server (docker01)
 ### Final Config
 - OS: Ubuntu Server 24.04.02 Noble
 - Hostname: docker01
@@ -40,4 +40,26 @@ sudo nano /etc/systemd/resolved.conf then add DNS and domain under [resolve]:
 
 ---
 ## Docker Config
-ex
+
+### Install Docker-Compose
+
+`sudo apt-get install docker-compose`
+
+Create a file called docker-compose.yml and write the following simple wikimedia setup.
+
+<img width="344" height="373" alt="github" src="https://github.com/user-attachments/assets/d4cc805d-64ad-4b2f-ae33-324f58ccff57" />
+
+Run `docker-compose up -d`
+
+<img width="323" height="71" alt="github2" src="https://github.com/user-attachments/assets/51e3b400-d0d7-4d57-814c-10771f1c986b" />
+
+Copy Docker system IP to a browser and connect using port 8080.
+
+<img width="690" height="488" alt="image" src="https://github.com/user-attachments/assets/a4249697-eb84-4f05-a729-f7f1986bb44a" />
+
+Set up the wiki by following the instructions on the page.
+
+<img width="486" height="330" alt="image" src="https://github.com/user-attachments/assets/2c4666bc-f4db-4a7c-b55b-ff34e614711e" />
+
+Optional: Download LocalSettings.php and uncomment the line in the yml to be able to apply them.
+
