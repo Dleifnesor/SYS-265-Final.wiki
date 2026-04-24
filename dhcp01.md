@@ -6,6 +6,7 @@
 - Network connectivity: Yes
 - DNS resolving: Yes
 - Local Admin: deployer
+- Redundant: Yes
 
 ### Setup
 - Set up local admin account: deployer, add to sudo group.
@@ -137,3 +138,7 @@ Configure Windows clients
 ipconfig /release
 ipconfig /renew
 ~~~
+
+## Redundancy
+
+Once both dhcp servers have been installed, add this block above the initial subnet declaration:
