@@ -1,9 +1,9 @@
 
-GPO Name: `Workstations-DFS-Profiles`  
-Linked To: `OU=Workstations,DC=grok,DC=local` and `DC=grok,DC=local` (domain root)  
+GPO Name: Workstations-DFS-Profiles
+Linked To: OU=Workstations,DC=grok,DC=local` and DC=grok,DC=local (domain root)  
 Applies To: W1 (172.16.1.104), W2 (172.16.1.101)  
-DFS Namespace: `\\grok.local\profiles`  
-DFS Folder: `\\grok.local\profiles\data`
+DFS Namespace: \\grok.local\profiles 
+DFS Folder: \\grok.local\profiles\data
 
 | Folder | Setting | Root Path |
 |---|---|---|
