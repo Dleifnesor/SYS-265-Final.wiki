@@ -155,4 +155,7 @@ ipconfig /renew
 
 Start the primary, and then the secondary dhcp server. You should see mention of the redundancy relationship we called "dhcpredundancy"
 
+<img width="734" height="85" alt="image" src="https://github.com/user-attachments/assets/59206735-10de-4a53-bea6-90f3d5dcf257" />
+
+
 
