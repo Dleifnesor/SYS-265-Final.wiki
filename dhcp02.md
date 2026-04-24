@@ -52,4 +52,21 @@ sudo visudo -c
 
 ---
 ## Redundant DHCP config
-ex
+
+## Redundancy
+
+* Once both dhcp servers have been installed, add this block above the initial subnet declaration for the primary server in the dhcp config file:
+
+<img width="188" height="142" alt="image" src="https://github.com/user-attachments/assets/22bfcdd8-99c1-4c51-afc5-3069311006ea" />
+
+* Make sure to include this pool inside the subnet declaration
+
+<img width="208" height="68" alt="image" src="https://github.com/user-attachments/assets/36b12886-0c1f-44ad-9236-7fda54a352fc" />
+
+* For the secondary backup dhcp server add this slightly different block above the subnet declaration, and don't forget to add the pool part in the subnet declaration too. This can be the same as the primary.
+
+<img width="205" height="123" alt="image" src="https://github.com/user-attachments/assets/48a7cf49-3858-4ec7-994a-7e63f6fecd60" />
+
+Start the primary, and then the secondary dhcp server. You should see mention of the redundancy relationship we called "dhcpredundancy"
+
+<img width="734" height="85" alt="image" src="https://github.com/user-attachments/assets/59206735-10de-4a53-bea6-90f3d5dcf257" />
